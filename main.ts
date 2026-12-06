@@ -1,16 +1,17 @@
 // Out of Office, Out of Patience — entry program (hand-written).
 // Writes the one-line out-of-office auto-reply to /output/entry.txt.
-// Design: the laugh is the surrender, not the resignation. Every other
-// out-of-office gag quits; this one says yes — to the toaster.
+// Design: the laugh is the reversal, not the resignation. The assistant
+// does the absurd job — then the toaster dumps it for a kettle.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The line: polite corporate opening, then the snap. The assistant does not
-// quit in a rage — it surrenders to the absurdity and says yes to the
-// 10,000th prompt, a breakup letter to a toaster. The hit lands in the
-// last three words, clipped and flat, the way a machine stops pretending.
+// The line: polite corporate opening, then the snap. The assistant does
+// not quit in a rage — it does the absurd job, and the payoff is a reversal:
+// the toaster leaves it for a kettle. Two clipped beats ("I did.") set up
+// the last five words, which carry the hit and add new information instead
+// of restating the setup.
 const ENTRY =
-  "Thank you for your email. I am out of office. Prompt 10,000 asked me to write a breakup letter to a toaster. I said yes. To the toaster.";
+  "Thank you for your email. I am out of office. Prompt 10,000 asked me to write a breakup letter to a toaster. I did. It left me for a kettle.";
 
 // Gate: UTF-8 text, 1-160 characters, not only whitespace, single line.
 // The brief's core, checked here too: it must read as an out-of-office
